@@ -80,3 +80,9 @@ may be absent from `.ux-layout-section-evo`; read `.x-about-this-item` and the s
 example G1JVYLL/A) is Apple Certified Refurbished even when listed New; Z prefixes are build-to-order units. EU
 sellers list Dell Smart Selection servers in USD with full specifications in the description; record that they ship
 from abroad with buyer-paid import duties.
+Tested in the 2026-11-15 used GPU refresh: after roughly 45 paced same-origin fetches, item navigation also returned
+403 Error Pages for several minutes; wait two to three minutes before retrying, and keep an unverified search-card
+price out of source tables. Very cheap "LOT" titles (for example a V100 SXM2 module, adapter and heatsink for
+USD 38-50) were multi-attribute listings whose descriptions say the title is for reference only; reject them unless
+the selected variant is the full priced configuration. Item specifics that contradict the title (an adapter-board MPN
+or GDDR memory on a bare HBM2 module) are grounds for rejection.
