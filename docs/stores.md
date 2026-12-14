@@ -59,6 +59,10 @@ snapshots and exclude any separately shown shipping or tax.
 
 ## Sources that need another route
 
+- eBay and Newegg from a cloud sandbox (tested 2026-12-14, with both hosts allowed by the network policy): plain
+  `curl` and headless Chromium both received eBay's Akamai 403 Error Page and Newegg's Cloudflare
+  security-verification challenge (`cf-mitigated: challenge`). Do not try to pass the challenge. Use the in-app
+  browser on the user's computer, where the 2026-11 refreshes worked; a refused request is not evidence of stock.
 - ARACE (tested 2026-11-08): the [Milk-V Jupiter NX page](https://arace.tech/products/milk-v-jupiter-nx?variant=43904659718324)
   reads in a browser; from the page, `fetch('/products/<handle>.js')` returns per-variant SKU, USD price and
   availability. Ships from Hong Kong; US shipping appears only at checkout.
