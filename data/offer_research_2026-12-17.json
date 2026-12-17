@@ -1,5 +1,5 @@
 {
-  "scope": "2026-12-17 offer research: add Apple Mac Studio M5 Ultra (96GB, 256GB, 512GB) new and used/open-box offers as GPU systems",
+  "scope": "2026-12-17 offer research: add Apple Mac Studio M5 Ultra (96GB, 256GB, 512GB) new and used/open-box offers as GPU systems; refresh the used Mac Studio M3 Ultra 512GB offer",
   "price_date_timezone": "UTC",
   "observation_window": "2026-12-17T23:15Z to 2026-12-17T23:40Z",
   "specification": {
@@ -122,5 +122,45 @@
     "eBay only; Apple Store, Amazon, B&H and Micro Center not checked (the last three are blocked per docs/stores.md)",
     "Single selected asking offers; eBay asking prices exceeded Apple list prices at observation time",
     "Price dates use the UTC date of observation (2026-12-17)"
-  ]
+  ],
+  "m3_ultra_refresh": {
+    "row": "used Mac Studio M3 Ultra 512GB",
+    "observation_window": "2026-12-17T23:50Z to 2026-12-18T00:00Z",
+    "search": "https://www.ebay.com/sch/i.html?_nkw=mac+studio+m3+ultra+512gb&LH_BIN=1&LH_ItemCondition=3000|2010|2020|2030|1500&_sop=15",
+    "previous": {
+      "url": "https://www.ebay.com/itm/327445054556",
+      "price_usd": 20000.0,
+      "status": "Banner: listing sold on Wed, Nov 11; schema OutOfStock; no purchase control"
+    },
+    "accepted": {
+      "url": "https://www.ebay.com/itm/198843035375",
+      "price_usd": 16499.0,
+      "seller": "IMS Supply (34299 feedback)",
+      "shipping_usd": 40.18,
+      "observation": "US $16,499.00 or Best Offer, Used, schema InStock, Buy It Now active, no banner; 32c CPU/80c GPU, 512GB, 1TB; minor scratches; includes Mac Studio, box, power cable"
+    },
+    "other_offers_seen": [
+      {
+        "url": "https://www.ebay.com/itm/880185671149",
+        "price_usd": 16999.0,
+        "status": "Verified live: Used, InStock, free shipping; greenonhk (24 feedback); 2TB"
+      },
+      {
+        "url": "https://www.ebay.com/itm/307297997180",
+        "price_usd": 16999.0,
+        "status": "Verified live: Good - Refurbished, InStock, free shipping; GoRoostr; front-edge ding"
+      },
+      {
+        "url": "https://www.ebay.com/itm/206767915006",
+        "price_usd": 16999.0,
+        "status": "Search card only; 4TB, AppleCare+, USD 195 shipping"
+      }
+    ],
+    "rejected": [
+      {
+        "url": "https://www.ebay.com/itm/860193927784",
+        "reason": "USD 17,000: free local pickup only; seller with no feedback"
+      }
+    ]
+  }
 }
