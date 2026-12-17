@@ -1,0 +1,126 @@
+{
+  "scope": "2026-12-17 offer research: add Apple Mac Studio M5 Ultra (96GB, 256GB, 512GB) new and used/open-box offers as GPU systems",
+  "price_date_timezone": "UTC",
+  "observation_window": "2026-12-17T23:15Z to 2026-12-17T23:40Z",
+  "specification": {
+    "urls": [
+      "https://www.apple.com/mac-studio/specs/",
+      "https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/"
+    ],
+    "bandwidth_gbs": 1200,
+    "basis": "Apple tech specs list 1.2TB/s for the 30-core CPU / 64-core GPU M5 Ultra and for the 36-core CPU / 80-core GPU configuration; 96GB base, configurable to 256GB or 512GB; 512GB requires the 36-core/80-core chip",
+    "tops": null,
+    "tops_basis": "Apple lists a 32-core Neural Engine without a TOPS figure; left empty as for M3 Ultra",
+    "list_prices_usd": {
+      "96GB 30c/64c 1TB": 5499,
+      "512GB 36c/80c 1TB": 22299,
+      "note": "Apple list prices from launch coverage; reference only, not offers"
+    }
+  },
+  "search": "https://www.ebay.com/sch/i.html?_nkw=mac+studio+m5+ultra&LH_BIN=1&_sop=15&_ipg=240",
+  "accepted": [
+    {
+      "condition": "new",
+      "memory_gb": 96,
+      "price_usd": 6299.0,
+      "url": "https://www.ebay.com/itm/366685716966",
+      "seller": "Stephen Computes (76 feedback)",
+      "shipping_usd": 0,
+      "observation": "US $6,299.00, Last one, schema InStock and NewCondition, Buy It Now active, no banner; MPN MHL74LL/A; description factory-sealed, 30c CPU/64c GPU, 96GB, 1TB, 1.2TB/s"
+    },
+    {
+      "condition": "new",
+      "memory_gb": 256,
+      "price_usd": 13200.0,
+      "url": "https://www.ebay.com/itm/237195331731",
+      "seller": "Bitworks (1431 feedback)",
+      "shipping_usd": 0,
+      "observation": "US $13,200.00, 3 available, InStock, NewCondition, Buy It Now active; item specifics 64-core GPU, 256GB, 1TB"
+    },
+    {
+      "condition": "new",
+      "memory_gb": 512,
+      "price_usd": 26395.0,
+      "url": "https://www.ebay.com/itm/407376604502",
+      "seller": "Deals Delux (25 feedback)",
+      "shipping_usd": 295.0,
+      "observation": "US $26,395.00 or Best Offer, InStock, NewCondition, Buy It Now active; 80-core GPU, 512GB, 1TB; description in hand"
+    },
+    {
+      "condition": "used",
+      "grade": "open box",
+      "memory_gb": 96,
+      "price_usd": 7500.0,
+      "url": "https://www.ebay.com/itm/880033329349",
+      "seller": "opinicus (145 feedback)",
+      "shipping_usd": 98.55,
+      "observation": "US $7,500.00 or Best Offer, InStock, Buy It Now active; specifics New but title/description Open Box; MHL74LL/A"
+    },
+    {
+      "condition": "used",
+      "grade": "open box",
+      "memory_gb": 256,
+      "price_usd": 14799.0,
+      "url": "https://www.ebay.com/itm/206676283152",
+      "seller": "aquisit (225 feedback)",
+      "shipping_usd": 75.0,
+      "observation": "US $14,799.00 or Best Offer, InStock, Buy It Now active; specifics New but title/description open box; 30c/64c, 256GB, 2TB"
+    },
+    {
+      "condition": "used",
+      "grade": "open box",
+      "memory_gb": 512,
+      "price_usd": 28400.0,
+      "url": "https://www.ebay.com/itm/820410418726",
+      "seller": "amateurapplestore (13 feedback)",
+      "shipping_usd": 400.0,
+      "observation": "US $28,400.00 or Best Offer, Open box, InStock, Buy It Now active; Z1U5000TJ 36c/80c 512GB 4TB; booted once"
+    }
+  ],
+  "other_offers_seen": [
+    {
+      "condition": "new",
+      "memory_gb": 512,
+      "url": "https://www.ebay.com/itm/820406728011",
+      "price_usd": 26499.0,
+      "status": "Verified live: 2 available, InStock, Buy It Now; USD 78.50 shipping; Dunns Sales (248 feedback)"
+    },
+    {
+      "condition": "new",
+      "memory_gb": 256,
+      "url": "https://www.ebay.com/itm/147732914860",
+      "price_usd": 13250.0,
+      "status": "Search card only; seller with 1 feedback"
+    },
+    {
+      "condition": "used",
+      "memory_gb": 256,
+      "url": "https://www.ebay.com/itm/336911646416",
+      "price_usd": 16000.0,
+      "status": "Verified live open box, InStock, free shipping; more expensive than accepted"
+    }
+  ],
+  "rejected": [
+    {
+      "url": "https://www.ebay.com/itm/801043089789",
+      "reason": "New 96GB USD 6,280: free local pickup only, no US shipping"
+    },
+    {
+      "url": "https://www.ebay.com/itm/960202087510",
+      "reason": "Open-box 256GB USD 13,000: seller aawa-3489 shows 0% positive across 7 ratings; not accepted as a reliable offer"
+    },
+    {
+      "url": "https://www.ebay.com/itm/167358179287",
+      "reason": "Multi-variation 'Lot of Configs' listing; USD 2,999.99 card price covers unselected variants"
+    },
+    {
+      "url": "https://www.ebay.com/itm/307184809318",
+      "reason": "UK seller listing priced from GBP RRP with import fees; not a US-domestic USD offer"
+    }
+  ],
+  "limitations": [
+    "eBay only; Apple Store, Amazon, B&H and Micro Center not checked (the last three are blocked per docs/stores.md)",
+    "Single selected asking offers; eBay asking prices exceeded Apple list prices at observation time",
+    "Price dates use the UTC date of observation (2026-12-17)"
+  ]
+}
